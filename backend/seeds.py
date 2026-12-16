@@ -102,7 +102,7 @@ ACCOUNTS = [
         "type": "expense",
         "monthly_budget": 0,
         "daily_budget_enabled": 0,
-        "subcategories": ["gifts", "dinner"],
+        "subcategories": ["dinner"],
         "sort_order": 11,
     },
     {
@@ -113,5 +113,14 @@ ACCOUNTS = [
         "daily_budget_enabled": 0,
         "subcategories": [],
         "sort_order": 12,
+    },
+    {
+        "slug": "gifts",
+        "display_name": "Gifts",
+        "type": "expense",
+        "monthly_budget": 0,
+        "daily_budget_enabled": 0,
+        "subcategories": ["family", "friends", "girlfriend"],
+        "sort_order": 13,
     },
 ]
