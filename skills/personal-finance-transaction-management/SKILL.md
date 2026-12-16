@@ -28,9 +28,9 @@ Hints for choosing an account (meaning that isn't stored in the DB):
 - **other_income** — any other income (freelance, gifts, refunds). Moved in full to savings.
 - **groceries** — supplies for the house: water, cleaning supplies, tissue, trash bags. Not food (that's **food**) and not anything for the body (that's **wellness**).
 - **wellness** — anything for the body: skincare, toiletries (soap, shampoo, toothpaste, deodorant), haircut, medicine, supplements.
-- **date** — anything spent on a date (dinner, activities). Gifts for the girlfriend go to **gifts**.
+- **date** — anything spent on a date or casually for the girlfriend (dinner, activities, flowers, small treats).
 - **charity** — donations, zakat, helping others in need.
-- **gifts** — presents for family, friends, or girlfriend.
+- **gifts** — presents for special occasions (birthdays, anniversaries, holidays) for family, friends, or girlfriend.
 
 ## Before Writing Anything
 
