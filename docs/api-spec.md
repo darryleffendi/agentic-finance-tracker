@@ -80,9 +80,9 @@ Returns all accounts in display order. Also triggers lazy materialization of any
 | `other_income` | Other Income | income |
 | `fixed` | Fixed Obligations | expense |
 | `food` | Food | expense |
-| `groceries` | Groceries & Personal Care | expense |
+| `groceries` | Groceries & Household | expense |
 | `transport` | Transport | expense |
-| `wellness` | Wellness & Personal | expense |
+| `wellness` | Health & Personal Care | expense |
 | `entertainment` | Social & Entertainment | expense |
 | `savings` | Savings | savings |
 | `investments` | Investments | savings |
@@ -207,7 +207,7 @@ Computes today's daily spending allowance across all accounts with `daily_budget
     },
     {
       "category": "groceries",
-      "display_name": "Groceries & Personal Care",
+      "display_name": "Groceries & Household",
       "monthly_budget": 281000.0,
       "spent_this_month": 106000.0,
       "remaining_in_month": 175000.0,
