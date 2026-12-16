@@ -172,6 +172,13 @@ export const Icon = {
       <path d="M20 12v9H4v-9M2 7h20v5H2zM12 21V7M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z" />
     </svg>
   ),
+  Flower: (p) => (
+    <svg {...iconBase(p)}>
+      <circle cx="12" cy="12" r="3" />
+      <path d="M12 16.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 1 1 12 7.5a4.5 4.5 0 1 1 4.5 4.5 4.5 4.5 0 1 1-4.5 4.5" />
+      <path d="M12 7.5V9M7.5 12H9M16.5 12H15M12 16.5V15M8 8l1.88 1.88M14.12 9.88L16 8M8 16l1.88-1.88M14.12 14.12L16 16" />
+    </svg>
+  ),
   HandHeart: (p) => (
     <svg {...iconBase(p)}>
       <path d="M12 11.5l-3.2-3.1a2 2 0 0 1 2.9-2.8l.3.3.3-.3a2 2 0 0 1 2.9 2.8z" />
@@ -191,6 +198,7 @@ export const ACCOUNT_ICON = {
   entertainment: Icon.Music,
   savings: Icon.Pig,
   investments: Icon.Trend2,
-  date: Icon.Gift,
+  date: Icon.Flower,
   charity: Icon.HandHeart,
+  gifts: Icon.Gift,
 }

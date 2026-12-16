@@ -44,7 +44,7 @@ ACCOUNTS = [
     },
     {
         "slug": "groceries",
-        "display_name": "Groceries & Personal Care",
+        "display_name": "Groceries & Household",
         "type": "expense",
         "monthly_budget": 281_000,
         "daily_budget_enabled": 1,
@@ -62,11 +62,11 @@ ACCOUNTS = [
     },
     {
         "slug": "wellness",
-        "display_name": "Wellness & Personal",
+        "display_name": "Health & Personal Care",
         "type": "expense",
         "monthly_budget": 338_000,
         "daily_budget_enabled": 0,
-        "subcategories": ["haircut", "medicine", "nutrition"],
+        "subcategories": ["haircut", "medicine", "nutrition", "skincare", "toiletries"],
         "sort_order": 7,
     },
     {
@@ -102,7 +102,7 @@ ACCOUNTS = [
         "type": "expense",
         "monthly_budget": 0,
         "daily_budget_enabled": 0,
-        "subcategories": ["gifts", "dinner"],
+        "subcategories": ["dinner"],
         "sort_order": 11,
     },
     {
@@ -113,5 +113,14 @@ ACCOUNTS = [
         "daily_budget_enabled": 0,
         "subcategories": [],
         "sort_order": 12,
+    },
+    {
+        "slug": "gifts",
+        "display_name": "Gifts",
+        "type": "expense",
+        "monthly_budget": 0,
+        "daily_budget_enabled": 0,
+        "subcategories": ["family", "friends", "girlfriend"],
+        "sort_order": 13,
     },
 ]

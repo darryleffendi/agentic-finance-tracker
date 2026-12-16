@@ -26,8 +26,11 @@ An unknown category is rejected. Don't invent a slug; pick the closest existing 
 Hints for choosing an account (meaning that isn't stored in the DB):
 - **salary** — monthly salary only. Auto-distributes to expense/savings accounts in proportion to their budgets.
 - **other_income** — any other income (freelance, gifts, refunds). Moved in full to savings.
-- **date** — anything spent on or for a date (gifts, dinner).
-- **charity** — anything given to people (donations, zakat, helping others).
+- **groceries** — supplies for the house: water, cleaning supplies, tissue, trash bags. Not food (that's **food**) and not anything for the body (that's **wellness**).
+- **wellness** — anything for the body: skincare, toiletries (soap, shampoo, toothpaste, deodorant), haircut, medicine, supplements.
+- **date** — anything spent on a date (dinner, activities). Gifts for the girlfriend go to **gifts**.
+- **charity** — donations, zakat, helping others in need.
+- **gifts** — presents for family, friends, or girlfriend.
 
 ## Before Writing Anything
 
